@@ -3,7 +3,7 @@ import { buildWaUrl } from "@/lib/data";
 import { getDict, type Locale } from "@/lib/i18n";
 import WaLink from "./WaLink";
 
-const MAPS_URL = "https://maps.app.goo.gl/bmrBKYata9K3qGBcA";
+const MAPS_URL = "https://maps.app.goo.gl/nxTY3fTKU1YvEaQD8";
 const MAP_EMBED_URL =
   "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3948.642993687454!2d114.3585051!3d-8.2386073!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd15baac5198c1b%3A0xc1c002d38d0f4721!2sIndoTrans%20Wisata%20(Open%20Trip%20%26%20Private%20Trip%20Banyuwangi)!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid";
 

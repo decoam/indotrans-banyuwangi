@@ -82,7 +82,7 @@ export default function Footer() {
                 <i className="fa-brands fa-tiktok text-sm"></i>
               </a>
               <a
-                href="https://maps.app.goo.gl/bmrBKYata9K3qGBcA"
+                href="https://maps.app.goo.gl/nxTY3fTKU1YvEaQD8"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-8 h-8 rounded-lg bg-[#131720] border border-[#1a1f2e] flex items-center justify-center hover:border-gold transition-colors"

@@ -107,8 +107,8 @@ const jsonLd = {
   logo: `${SITE_URL}/INDOTRANS.png`,
   telephone: "+62-899-1010-528",
   email: "indotranssarana@gmail.com",
-  sameAs: ["https://maps.app.goo.gl/bmrBKYata9K3qGBcA"],
-  hasMap: "https://maps.app.goo.gl/bmrBKYata9K3qGBcA",
+  sameAs: ["https://maps.app.goo.gl/nxTY3fTKU1YvEaQD8"],
+  hasMap: "https://maps.app.goo.gl/nxTY3fTKU1YvEaQD8",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Jl. Ikan Layur No. 19, Sobo",
