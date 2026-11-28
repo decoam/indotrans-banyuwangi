@@ -330,7 +330,8 @@ const id = {
       "Halo INDOTRANS! Saya ingin bertanya tentang paket wisata atau sewa kendaraan di Banyuwangi.",
   },
   footer: {
-    brandDesc: "Jasa Transportasi, Penyewaan Kendaraan Dan Perjalanan.",
+    brandDesc:
+      "Jasa Transportasi, Penyewaan Kendaraan Dan Perjalanan Dinas Dan Wisata. Mengutamakan kenyamanan, keamanan, dan kepuasan wisatawan.",
     quickLinks: "Navigasi Cepat",
     featured: "Destinasi Unggulan",
     contact: "Hubungi Kami",
@@ -673,7 +674,8 @@ const en: typeof id = {
       "Hello INDOTRANS! I would like to ask about tour packages or vehicle rental in Banyuwangi.",
   },
   footer: {
-    brandDesc: "Transportation Services, Vehicle Rental, and Travel.",
+    brandDesc:
+      "Transportation services, vehicle rental, and official business and leisure trips. Prioritizing comfort, safety, and tourist satisfaction.",
     quickLinks: "Quick Links",
     featured: "Featured Destinations",
     contact: "Contact Us",
