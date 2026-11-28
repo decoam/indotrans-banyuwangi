@@ -335,11 +335,6 @@ const id = {
     quickLinks: "Navigasi Cepat",
     featured: "Destinasi Unggulan",
     contact: "Hubungi Kami",
-    officeOperationCheckpoint: "Kantor Operasional & Checkpoint",
-    addressOperation:
-      "Adimas Giri Residence S14, Jl. Hayam Wuruk, Krajan II, 68422 Kabupaten Banyuwangi, Jawa Timur",
-    addressCheckpoint:
-      "Gang Delima No. 73, Lingkungan Tj., Bulusan, Kec. Kalipuro, Kabupaten Banyuwangi, Jawa Timur 68421",
     navHome: "Beranda",
     navAdvantages: "Keunggulan Layanan",
     navAbout: "Tentang Kami",
@@ -683,11 +678,6 @@ const en: typeof id = {
     quickLinks: "Quick Links",
     featured: "Featured Destinations",
     contact: "Contact Us",
-    officeOperationCheckpoint: "Operational & Checkpoint Office",
-    addressOperation:
-      "Adimas Giri Residence S14, Jl. Hayam Wuruk, Krajan II, 68422 Banyuwangi Regency, East Java",
-    addressCheckpoint:
-      "Gang Delima No. 73, Lingkungan Tj., Bulusan, Kalipuro District, Banyuwangi Regency, East Java 68421",
     navHome: "Home",
     navAdvantages: "Service Advantages",
     navAbout: "About Us",

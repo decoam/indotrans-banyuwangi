@@ -133,36 +133,7 @@ export default function Footer() {
             <ul className="space-y-3 text-xs">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-gold shrink-0 mt-0.5" />
-                <a
-                  href="https://maps.app.goo.gl/bmrBKYata9K3qGBcA"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-gold transition-colors"
-                >
-                  {d.footer.address}
-                </a>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-gold shrink-0 mt-0.5" />
-                <div>
-                  <p className="text-gray-300 font-medium mb-1">{d.footer.officeOperationCheckpoint}</p>
-                  <a
-                    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.footer.addressOperation)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block hover:text-gold transition-colors mb-1"
-                  >
-                    {d.footer.addressOperation}
-                  </a>
-                  <a
-                    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.footer.addressCheckpoint)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block hover:text-gold transition-colors"
-                  >
-                    {d.footer.addressCheckpoint}
-                  </a>
-                </div>
+               
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-gold shrink-0" />
