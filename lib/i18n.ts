@@ -330,8 +330,7 @@ const id = {
       "Halo INDOTRANS! Saya ingin bertanya tentang paket wisata atau sewa kendaraan di Banyuwangi.",
   },
   footer: {
-    brandDesc:
-      "Penyedia jasa tour & travel serta rental mobil dan motor resmi terpercaya di Banyuwangi. Mengutamakan kenyamanan, keamanan, dan kepuasan wisatawan.",
+    brandDesc: "Jasa Transportasi, Penyewaan Kendaraan Dan Perjalanan.",
     quickLinks: "Navigasi Cepat",
     featured: "Destinasi Unggulan",
     contact: "Hubungi Kami",
@@ -674,8 +673,7 @@ const en: typeof id = {
       "Hello INDOTRANS! I would like to ask about tour packages or vehicle rental in Banyuwangi.",
   },
   footer: {
-    brandDesc:
-      "A trusted official tour & travel and car/motorbike rental provider in Banyuwangi. Prioritizing comfort, safety, and tourist satisfaction.",
+    brandDesc: "Transportation Services, Vehicle Rental, and Travel.",
     quickLinks: "Quick Links",
     featured: "Featured Destinations",
     contact: "Contact Us",
