@@ -139,9 +139,9 @@ export default function Footer() {
                     href="https://maps.app.goo.gl/nxTY3fTKU1YvEaQD8"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-gold transition-colors break-all"
+                    className="hover:text-gold transition-colors"
                   >
-                    https://maps.app.goo.gl/nxTY3fTKU1YvEaQD8
+                    {d.footer.address}
                   </a>
                 </div>
               </li>
