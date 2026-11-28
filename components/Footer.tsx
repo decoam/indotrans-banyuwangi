@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
-import { SITE_NAME, WHATSAPP_NUMBER } from "@/lib/data";
+import { WHATSAPP_NUMBER } from "@/lib/data";
 import { getDict, getLocaleFromPath } from "@/lib/i18n";
 import WaLink from "./WaLink";
 
@@ -166,7 +166,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[#1a1f2e] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
           <div>
-            &copy; {currentYear} {SITE_NAME}. {d.footer.rights}
+            &copy; {currentYear} PT. INDORAYA TRANATA SARANA. {d.footer.rights}
           </div>
           <div className="flex items-center gap-4">
             <span>{d.footer.location}</span>
