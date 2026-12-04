@@ -1,5 +1,5 @@
 export const WHATSAPP_NUMBER = "628991010528";
-export const SITE_URL = "https://indotransbanyuwangi.com";
+export const SITE_URL = "https://www.indotransbanyuwangi.com";
 export const SITE_NAME = "INDOTRANS Banyuwangi";
 
 export function buildWaUrl(message: string) {

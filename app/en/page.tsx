@@ -48,8 +48,8 @@ export default function HomeEn() {
       <Hero locale="en" />
       <Keunggulan locale="en" />
       <TentangKami locale="en" />
-      <PaketWisata locale="en" />
-      <SewaArmada locale="en" />
+      <PaketWisata locale="en" teaser />
+      <SewaArmada locale="en" teaser />
       <Kalkulator locale="en" />
       <Galeri locale="en" />
       <FAQ locale="en" />

@@ -18,9 +18,9 @@ export default function Footer() {
   const navLinks = [
     { href: `${base}/#home`, label: d.footer.navHome },
     { href: `${base}/#keunggulan`, label: d.footer.navAdvantages },
-    { href: `${base}/#tentang-kami`, label: d.footer.navAbout },
-    { href: `${base}/#paket-wisata`, label: d.footer.navPackages },
-    { href: `${base}/#sewa-armada`, label: d.footer.navFleet },
+    { href: `${base}/tentang-kami`, label: d.footer.navAbout },
+    { href: `${base}/paket-wisata`, label: d.footer.navPackages },
+    { href: `${base}/sewa-armada`, label: d.footer.navFleet },
     { href: `${base}/#kalkulator`, label: d.footer.navCalculator },
     { href: `${base}/#galeri`, label: d.footer.navGallery },
     { href: `${base}/#faq`, label: d.footer.navFaq },
@@ -64,22 +64,37 @@ export default function Footer() {
             <p className="text-gray-400 text-xs leading-relaxed mb-4">{d.footer.brandDesc}</p>
             <div className="flex gap-3 text-gold">
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/indotrans.banyuwangi/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-8 h-8 rounded-lg bg-[#131720] border border-[#1a1f2e] flex items-center justify-center hover:border-gold transition-colors"
-                aria-label="Instagram"
+                aria-label="Instagram INDOTRANS Banyuwangi"
               >
-                <i className="fa-brands fa-instagram text-sm"></i>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-4 h-4"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
               </a>
               <a
-                href="https://tiktok.com"
+                href="https://www.tiktok.com/@indo.transss"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-8 h-8 rounded-lg bg-[#131720] border border-[#1a1f2e] flex items-center justify-center hover:border-gold transition-colors"
-                aria-label="TikTok"
+                aria-label="TikTok INDOTRANS Banyuwangi"
               >
-                <i className="fa-brands fa-tiktok text-sm"></i>
+                <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
+                  <path d="M16.5 3c.3 2.1 1.5 3.6 3.5 3.9V9c-1.4 0-2.6-.4-3.6-1.1v6.3c0 3.1-2.4 5.6-5.5 5.6S5.4 17.3 5.4 14.2c0-3 2.3-5.4 5.2-5.6v2.8c-1.4.2-2.4 1.4-2.4 2.8 0 1.6 1.3 2.8 2.9 2.8s2.9-1.2 2.9-2.8V3h2.5Z" />
+                </svg>
               </a>
               <a
                 href="https://maps.app.goo.gl/nxTY3fTKU1YvEaQD8"

@@ -14,8 +14,8 @@ export default function Home() {
       <Hero />
       <Keunggulan />
       <TentangKami />
-      <PaketWisata />
-      <SewaArmada />
+      <PaketWisata teaser />
+      <SewaArmada teaser />
       <Kalkulator />
       <Galeri />
       <FAQ />

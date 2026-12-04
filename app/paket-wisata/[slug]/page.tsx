@@ -72,7 +72,7 @@ export default function PaketDetailPage({ params }: { params: { slug: string } }
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Beranda", item: SITE_URL },
-          { "@type": "ListItem", position: 2, name: "Paket Wisata", item: `${SITE_URL}/#paket-wisata` },
+          { "@type": "ListItem", position: 2, name: "Paket Wisata", item: `${SITE_URL}/paket-wisata` },
           { "@type": "ListItem", position: 3, name: tour.title, item: url },
         ],
       },

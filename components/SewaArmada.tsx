@@ -2,19 +2,28 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { Car, Bike, Check, MessageCircle, Shield } from "lucide-react";
+import Link from "next/link";
+import { Car, Bike, Check, MessageCircle, Shield, ArrowRight } from "lucide-react";
 import { buildWaUrl } from "@/lib/data";
 import { getArmadaMobil, getArmadaMotor } from "@/lib/data.en";
 import { getDict, type Locale } from "@/lib/i18n";
 import WaLink from "./WaLink";
 
-export default function SewaArmada({ locale = "id" }: { locale?: Locale }) {
+export default function SewaArmada({
+  locale = "id",
+  teaser = false,
+}: {
+  locale?: Locale;
+  teaser?: boolean;
+}) {
   const d = getDict(locale);
+  const base = locale === "en" ? "/en" : "";
   const [activeTab, setActiveTab] = useState<"car" | "bike">("car");
   const mobil = getArmadaMobil(locale);
   const motor = getArmadaMotor(locale);
 
   const currentList = activeTab === "car" ? mobil : motor;
+  const shownList = teaser ? currentList.slice(0, 8) : currentList;
 
   return (
     <section id="sewa-armada" className="py-20 bg-[#0a0d14] relative">
@@ -59,7 +68,7 @@ export default function SewaArmada({ locale = "id" }: { locale?: Locale }) {
 
         {/* Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {currentList.map((unit) => {
+          {shownList.map((unit) => {
             const waUrl = buildWaUrl(unit.waMessage);
             return (
               <div key={unit.id} className="card-dark flex flex-col group">
@@ -136,6 +145,18 @@ export default function SewaArmada({ locale = "id" }: { locale?: Locale }) {
             );
           })}
         </div>
+
+        {teaser && (
+          <div className="text-center mt-12">
+            <Link
+              href={`${base}/sewa-armada`}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-[#07090d] bg-gold-gradient shadow-gold hover:brightness-110 transition-all"
+            >
+              {locale === "en" ? "View all vehicles" : "Lihat semua armada"}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        )}
       </div>
     </section>
   );

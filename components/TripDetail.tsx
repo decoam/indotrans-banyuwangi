@@ -13,6 +13,7 @@ import {
   CalendarDays,
   Backpack,
   ScrollText,
+  ArrowRight,
 } from "lucide-react";
 import { paketWisata, openTrip, buildWaUrl } from "@/lib/data";
 import { getDict, type Locale } from "@/lib/i18n";
@@ -48,7 +49,7 @@ export default function TripDetail({ tour, locale = "id" }: { tour: Tour; locale
 
         <div className="section-container relative z-10">
           <Link
-            href={`${base}/#paket-wisata`}
+            href={isOpenTrip ? `${base}/open-trip` : `${base}/paket-wisata`}
             className="inline-flex items-center gap-2 text-xs font-semibold text-gray-300 hover:text-gold mb-6 transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -287,6 +288,25 @@ export default function TripDetail({ tour, locale = "id" }: { tour: Tour; locale
                 </li>
               ))}
             </ul>
+          </div>
+
+          {/* Rental cross-sell */}
+          <div className="rounded-2xl bg-[#0f1218] border border-gold/30 p-6">
+            <h3 className="font-outfit text-sm font-bold text-white mb-2">
+              {locale === "en" ? "Need a car or motorbike?" : "Butuh sewa mobil atau motor?"}
+            </h3>
+            <p className="text-xs text-gray-300 mb-4 leading-relaxed">
+              {locale === "en"
+                ? "Well-maintained fleet, self drive or with driver, 24-hour pickup in Banyuwangi."
+                : "Armada terawat, lepas kunci atau dengan driver, antar-jemput 24 jam di Banyuwangi."}
+            </p>
+            <Link
+              href={`${base}/sewa-armada`}
+              className="inline-flex items-center gap-2 text-sm font-bold text-gold hover:brightness-110 transition-all"
+            >
+              {locale === "en" ? "View rental fleet" : "Lihat sewa armada"}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </aside>
       </div>

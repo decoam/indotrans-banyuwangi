@@ -24,16 +24,16 @@ export default function Navbar() {
   const mainNavLinks = [
     { href: `${base}/#home`, label: d.nav.home },
     {
-      href: `${base}/#tentang-kami`,
+      href: `${base}/tentang-kami`,
       label: d.nav.about,
       dropdown: [
-        { href: `${base}/#tentang-kami`, label: d.nav.profile },
+        { href: `${base}/tentang-kami`, label: d.nav.profile },
         { href: `${base}/#galeri`, label: d.nav.gallery },
         { href: `${base}/#testimoni`, label: d.nav.reviews },
       ],
     },
-    { href: `${base}/#paket-wisata`, label: d.nav.packages },
-    { href: `${base}/#sewa-armada`, label: d.nav.fleet },
+    { href: `${base}/paket-wisata`, label: d.nav.packages },
+    { href: `${base}/sewa-armada`, label: d.nav.fleet },
     { href: `${base}/#kalkulator`, label: d.nav.calculator },
     { href: `${base}/#faq`, label: d.nav.faq },
   ];

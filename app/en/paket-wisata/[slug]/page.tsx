@@ -77,7 +77,7 @@ export default function PaketDetailPageEn({ params }: { params: { slug: string }
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/en` },
-          { "@type": "ListItem", position: 2, name: "Tour Packages", item: `${SITE_URL}/en#paket-wisata` },
+          { "@type": "ListItem", position: 2, name: "Tour Packages", item: `${SITE_URL}/en/paket-wisata` },
           { "@type": "ListItem", position: 3, name: tour.title, item: url },
         ],
       },

@@ -111,16 +111,32 @@ function CardSlideshow({ images, alt }: { images: string[]; alt: string }) {
   );
 }
 
-export default function PaketWisata({ locale = "id" }: { locale?: Locale }) {
+export default function PaketWisata({
+  locale = "id",
+  only,
+  teaser = false,
+}: {
+  locale?: Locale;
+  only?: "paket" | "opentrip";
+  teaser?: boolean;
+}) {
   const d = getDict(locale);
+  const base = locale === "en" ? "/en" : "";
   const tabs = filterTabs(locale);
-  const allTours = [...getPaketWisata(locale), ...getOpenTrip(locale)];
+  const allTours =
+    only === "opentrip"
+      ? getOpenTrip(locale)
+      : only === "paket"
+        ? getPaketWisata(locale)
+        : [...getPaketWisata(locale), ...getOpenTrip(locale)];
   const [activeFilter, setActiveFilter] = useState("all");
 
   const filteredTours = allTours.filter((t) => {
     if (activeFilter === "all") return true;
     return t.categories.includes(activeFilter);
   });
+
+  const shownTours = teaser ? filteredTours.slice(0, 6) : filteredTours;
 
   return (
     <section id="paket-wisata" className="py-24 bg-[#07090d] relative overflow-hidden">
@@ -142,25 +158,27 @@ export default function PaketWisata({ locale = "id" }: { locale?: Locale }) {
         </div>
 
         {/* Filter */}
-        <div className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12">
-          {tabs.map((tab) => (
-            <button
-              key={tab.id}
-              onClick={() => setActiveFilter(tab.id)}
-              className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-300 ${
-                activeFilter === tab.id
-                  ? "bg-gold text-[#07090d] shadow-gold font-bold scale-[1.02]"
-                  : "bg-[#0f1218] text-gray-400 hover:text-white hover:bg-[#131720] border border-[#1a1f2e]"
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </div>
+        {!only && (
+          <div className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12">
+            {tabs.map((tab) => (
+              <button
+                key={tab.id}
+                onClick={() => setActiveFilter(tab.id)}
+                className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-300 ${
+                  activeFilter === tab.id
+                    ? "bg-gold text-[#07090d] shadow-gold font-bold scale-[1.02]"
+                    : "bg-[#0f1218] text-gray-400 hover:text-white hover:bg-[#131720] border border-[#1a1f2e]"
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+        )}
 
         {/* Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 xl:gap-8 items-stretch">
-          {filteredTours.map((tour) => {
+          {shownTours.map((tour) => {
             const waUrl = buildWaUrl(tour.waMessage);
             const isBestValue = tour.id === "3d2n";
             const isOpenTrip = tour.categories.includes("opentrip");
@@ -312,6 +330,18 @@ export default function PaketWisata({ locale = "id" }: { locale?: Locale }) {
             );
           })}
         </div>
+
+        {teaser && (
+          <div className="text-center mt-12">
+            <Link
+              href={`${base}/paket-wisata`}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-[#07090d] bg-gold-gradient shadow-gold hover:brightness-110 transition-all"
+            >
+              {locale === "en" ? "View all packages" : "Lihat semua paket"}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        )}
       </div>
     </section>
   );

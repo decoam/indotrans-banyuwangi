@@ -19,7 +19,7 @@ export async function generateMetadata({
   const url = `${SITE_URL}/en/open-trip/${tour.slug}`;
   return {
     title: `${tour.title} – ${tour.hargaDisplay}`,
-    description: `${tour.desc} Starting from ${tour.hargaDisplay}/person (Indonesian). ${tour.jadwal}.`,
+    description: tour.desc,
     keywords: [
       tour.title,
       "open trip banyuwangi",
@@ -92,7 +92,7 @@ export default function OpenTripDetailPageEn({ params }: { params: { slug: strin
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/en` },
-          { "@type": "ListItem", position: 2, name: "Open Trip", item: `${SITE_URL}/en#paket-wisata` },
+          { "@type": "ListItem", position: 2, name: "Open Trip", item: `${SITE_URL}/en/open-trip` },
           { "@type": "ListItem", position: 3, name: tour.title, item: url },
         ],
       },

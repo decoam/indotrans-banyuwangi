@@ -19,7 +19,7 @@ export async function generateMetadata({
   const url = `${SITE_URL}/open-trip/${tour.slug}`;
   return {
     title: `${tour.title} – ${tour.hargaDisplay}`,
-    description: `${tour.desc} Harga mulai ${tour.hargaDisplay}/orang (WNI). ${tour.jadwal}.`,
+    description: tour.desc,
     keywords: [
       tour.title,
       "open trip banyuwangi",
@@ -87,7 +87,7 @@ export default function OpenTripDetailPage({ params }: { params: { slug: string 
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Beranda", item: SITE_URL },
-          { "@type": "ListItem", position: 2, name: "Open Trip", item: `${SITE_URL}/#paket-wisata` },
+          { "@type": "ListItem", position: 2, name: "Open Trip", item: `${SITE_URL}/open-trip` },
           { "@type": "ListItem", position: 3, name: tour.title, item: url },
         ],
       },

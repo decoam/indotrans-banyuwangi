@@ -174,13 +174,13 @@ export default function Hero({ locale = "id" }: { locale?: Locale }) {
 
             <div className="flex items-center gap-3">
               <a
-                href={`${base}/#paket-wisata`}
+                href={`${base}/paket-wisata`}
                 className="px-5 py-3.5 rounded-xl text-xs sm:text-sm font-semibold text-gray-200 bg-[#131720]/80 border border-[#1a1f2e] hover:border-gold hover:text-gold transition-all"
               >
                 {d.hero.viewPackages}
               </a>
               <a
-                href={`${base}/#sewa-armada`}
+                href={`${base}/sewa-armada`}
                 className="px-5 py-3.5 rounded-xl text-xs sm:text-sm font-semibold text-gray-200 bg-[#131720]/80 border border-[#1a1f2e] hover:border-gold hover:text-gold transition-all"
               >
                 {d.hero.rentFleet}
